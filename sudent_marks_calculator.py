@@ -17,7 +17,7 @@ elif average >= 40:
     grade = "D"
 else:
     grade = "F"
-print("\n----- STUDENT RESULT -----")
+print("\n------ STUDENT RESULT ------")
 print("Name:", name)
 print("Total:", total, "/ 500")
 print("Average:", average)
