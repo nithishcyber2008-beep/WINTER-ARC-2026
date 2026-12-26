@@ -1,4 +1,4 @@
-# WINTER-ATC-2026
+# WINTER-ARC-2026
 My Winter Arc Python Programming Project 
 
 # Student Marks Calculator
