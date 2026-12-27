@@ -27,5 +27,5 @@ python student_marks_calculator.py
 - Arithmetic operations
 - If and elif conditions
 ## Author
-Your Name
-CSE Student
+Name: Nithish kumar S 
+B.E.CSE(CYBER SECURITY)Student
