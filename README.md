@@ -28,4 +28,5 @@ python student_marks_calculator.py
 - If and elif conditions
 ## Author
 Name: Nithish kumar S 
+
 B.E.CSE(CYBER SECURITY)Student
